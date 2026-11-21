@@ -1,47 +1,29 @@
- <div align="center">
-  <img src="./header.png" width="90%" alt="fy2ne — connecting ideas" />
+<div align="center">
+  <img src="./header.png" width="90%" alt="fy2ne — systems & infrastructure" />
 </div>
 
 <p align="center">
-  Systems infrastructure · AI engineering · CyberSecurity
+  AI Systems · Transport Protocols · Low-Level Runtimes
 </p>
-
 
 ---
 
-I build systems, tools, and infrastructure at the intersection of low-level engineering and AI.
+I build low-level systems, high-throughput protocols, and runtime infrastructure at the intersection of native performance and AI.
 
-My work spans GPU-accelerated perception, agent runtimes, browser automation, and protocol engineering.
+### Systems & Research
 
-## Projects
+- **[XASP](https://github.com/fy2ne/XASP)** ⇋ Physical-tile spectral TCP transport for disaggregated TPU and GPU KV-cache transfer.
+- **[VACT](https://github.com/fy2ne/VACT)** ⇋ Direct3D 11 GPU screen perception pipeline and zero-copy shared-memory IPC (`0.74 ms` loop, sub-1% CPU).
+- **[Celeris](https://github.com/fy2ne/Celeris)** ⇋ Rust JNI and Netty outbound framing and compression transport engine (`100 us` P99 burst, `78.7%` wire savings).
+- **[Muto](https://muto.fy2ne.me)** ⇋ Dynamic JVM runtime solving the 17-year Minecraft modding limitation; hot-reloads Fabric Mixin mods live in `<500 ms` without restarting the game.
+- **[Weavetab](https://weavetab.dev)** ⇋ Autonomous browser automation infrastructure for AI agents (Weavetab MCP, Weavetab for Chrome, Weavetab Gate).
+- **[Exos Studios](https://github.com/exosstudios)** ⇋ Systems software and developer tooling collective.
 
-**[VACT](https://vact.fy2ne.me)**  
-GPU-accelerated screen perception and IPC for autonomous desktop agents. Uses Direct3D 11 compute shaders to deliver low-latency vector updates.
+### Toolchain
 
-**[Weavetab](https://github.com/Weavetab)**  
-An open-source foundation for AI browser automation, built on Chrome DevTools Protocol with a local-first architecture.
+`Rust` · `C++` · `TypeScript` · `Java` · `Python`  
+`Direct3D 11` · `Netty / JNI` · `Chrome DevTools Protocol` · `Cloudflare`
 
-**[Muto](https://github.com/fy2ne/Muto)**  
-Developer runtime. Hot-swap mods live with no JVM restart. Built on classloader rotation, live registry thawing, and a JVM agent that hooks before your game even starts.
+### Coordinates
 
-**[Exos Studios](https://github.com/exosstudios)**  
-A development collective focused on tools, infrastructure, and systems engineering. 
-
-**[fy2ne.me](https://fy2ne.me)**  
-Personal site, technical writing, and engineering notes.
-
-## Stack
-
-`TypeScript` · `Rust` · `C++` · `JavaScript` · `Python` · `Java`
-
-`Node.js` · `React` · `Direct3D 11` · `Cloudflare` · `Chrome DevTools Protocol`
-
-## Links
-
-- [Website](https://fy2ne.me)
-- [GitHub](https://github.com/fy2ne)
-- [X / Twitter](https://twitter.com/fy2ne)
-- [Discord](https://discord.com/users/1165043058715394199)
-- [YouTube](https://youtube.com/@fy2ne)
-- [Modrinth](https://modrinth.com/user/fy2ne)
-
+[Website](https://fy2ne.me) · [GitHub](https://github.com/fy2ne) · [X](https://x.com/fy2ne) · [Discord](https://discord.com/users/1165043058715394199) · [Modrinth](https://modrinth.com/user/fy2ne) · [YouTube](https://youtube.com/@fy2ne) · [Ko-fi](https://ko-fi.com/fy2ne)
