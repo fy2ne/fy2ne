@@ -1,10 +1,7 @@
 <div align="center">
   <img src="./b2ccf8d8-add1-4ddd-8ce1-e39aa786d0d4.png" width="90%" alt="fy2ne — systems & infrastructure" />
 </div>
-
----
-
-I build low-level systems, high-throughput protocols, and runtime infrastructure at the intersection of native performance and AI.
+Focus Yields To Nothing Else.
 
 ### Systems & Research
 
@@ -14,7 +11,6 @@ I build low-level systems, high-throughput protocols, and runtime infrastructure
 - **[Muto](https://muto.fy2ne.me)** ⇋ Dynamic JVM runtime solving the 17-year Minecraft modding limitation; hot-reloads Fabric Mixin mods live in `<500 ms` without restarting the game.
 - **[Weavetab](https://weavetab.dev)** ⇋ Autonomous browser automation infrastructure for AI agents (Weavetab MCP, Weavetab for Chrome, Weavetab Gate).
 - **[Exos Studios](https://github.com/exosstudios)** ⇋ Systems software and developer tooling collective.
-- **[fy2ne](https://fy2ne.me)** ⇋ me:)
 ### Toolchain
 
 `Rust` · `C++` · `TypeScript` · `Java` · `Python`  
