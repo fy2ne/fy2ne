@@ -2,10 +2,6 @@
   <img src="./b2ccf8d8-add1-4ddd-8ce1-e39aa786d0d4.png" width="90%" alt="fy2ne — systems & infrastructure" />
 </div>
 
-<p align="center">
-  AI Systems · Transport Protocols · Low-Level Runtimes
-</p>
-
 ---
 
 I build low-level systems, high-throughput protocols, and runtime infrastructure at the intersection of native performance and AI.
