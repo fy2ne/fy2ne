@@ -1,7 +1,6 @@
 <div align="center">
   <img src="./b2ccf8d8-add1-4ddd-8ce1-e39aa786d0d4.png" width="90%" alt="fy2ne — systems & infrastructure" />
 </div>
-Focus Yields To Nothing Else.
 
 ### Systems & Research
 
